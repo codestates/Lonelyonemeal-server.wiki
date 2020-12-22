@@ -1,5 +1,3 @@
-# Team Rules
-<p>
 
 ## Basic Rules
 * 9 to 6 / 그 외의 시간은 자유롭게!

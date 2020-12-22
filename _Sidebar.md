@@ -1,4 +1,4 @@
-# 아이콘 넣어주세요!
+# 사이트 로고 넣어주세요!
 [🏠 Home](https://github.com/codestates/night-server/wiki)	
 
 [👨‍👩‍👦‍👦 Members](https://github.com/codestates/night-server/wiki/Members)

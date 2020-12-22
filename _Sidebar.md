@@ -8,3 +8,5 @@
 [🥇 Requirements](https://github.com/codestates/night-server/wiki/Requirements)
 
 [📄 APIs](https://github.com/codestates/night-server/wiki/APIs)
+
+[📄 Database](https://github.com/codestates/night-server/wiki/Database)

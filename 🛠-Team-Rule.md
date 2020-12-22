@@ -1,7 +1,7 @@
 # Team Rules
 <p>
 
-## Role
+## Basic Rules
 * 9 to 6 / 그 외의 시간은 자유롭게!
 * 10시 Stand up Meeting, (4시? 5시?) Code Review
 * 매일 운동 1시간 (이거 하는건가요..?ㅋㅋ)
@@ -10,9 +10,9 @@
 
 ## Issue Fromat
 ### Title
-* **[Position]featureN/#번호/작업내용**
+* **[Position]작업위치/작업내용**
 
-   >ex) [Server]feature1/#01/Package.json devDependencies 설정
+   >ex) [Back]Server/Package.json devDependencies 설정
 <p>
 
 ### Body
@@ -20,19 +20,26 @@
 <p>
 
 ### Label
+* C: 실제 소요 시간 (C: 00h)
 * E: 예상 소요 시간 (E: 00h)
 * Front-end / Back-end: 작업하는 포지션
 * L: 해당 작업 위치 (Client / Server / Database / Component / ..etc)
 <br>
 
-## Commit -m Format
-* **ADD/EDIT/FIXED/COMPLETED/..ETC + 작업내용**
+## PR Format
+* **[Position]<현재 진행도>:<파일 이름>**
 
-   >ex) COMPLETED Login API
+   >ex) [Front]Completed:Login.js
+<br>
+
+## Commit -m Format
+* **Add/Edit/Fixed/Completed/..ETC + 작업내용**
+
+   >ex) Completed Login API
 <br>
 
 ## Branch name format
-* 기능 별 - `feature` or `좋은거 있으면 추천 부탁드려요` / 0000(month/date)
+* 기능 별 - `feature` or `좋은거 있으면 추천 부탁드려요` / 1221(M/D)
 <br>
 
 ## Varible Type
@@ -50,4 +57,3 @@
 ## Node & Npm Version
 * 확인 후 수정
 <br>
-

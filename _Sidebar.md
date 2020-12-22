@@ -12,3 +12,5 @@
 [📄 Database](https://github.com/codestates/night-server/wiki/Database)
 
 [📄 System Structure](https://github.com/codestates/night-server/wiki/System-Structure)
+
+[📄 WireFrame](https://github.com/codestates/night-server/wiki/WireFrame)

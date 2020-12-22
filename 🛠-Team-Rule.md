@@ -32,7 +32,7 @@
    >ex) [Front]Completed:Login.js
 <br>
 
-## Commit -m Format
+## Commit Format
 * **Add/Edit/Fixed/Completed/..ETC + 작업내용**
 
    >ex) Completed Login API

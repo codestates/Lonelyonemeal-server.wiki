@@ -26,7 +26,7 @@
 * L: 해당 작업 위치 (Client / Server / Database / Component / ..etc)
 <br>
 
-## PR Format
+## P/R Format
 * **[Position]<현재 진행도>:<파일 이름>**
 
    >ex) [Front]Completed:Login.js

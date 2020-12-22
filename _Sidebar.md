@@ -1,5 +1,5 @@
 # Overview
-### [홈](Quick-start)	 
+### [홈](https://github.com/codestates/night-server/wiki)	 
 
  [Examples](Examples)	
 

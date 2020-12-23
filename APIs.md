@@ -1,4 +1,5 @@
 [API문서 링크](https://app.gitbook.com/@bsjp9400/s/teamproject/)
+(...ing)
 
 ## 로그인 및 회원가입
 

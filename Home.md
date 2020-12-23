@@ -1,5 +1,4 @@
-<img src="https://www.flaticon.com/svg/static/icons/svg/1980/1980874.svg" height="100" width="100" ><p>
-(사이트 로고 및 이름 이미지 수정)
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/tpkh7Fs/logo.png" alt="logo" border="0"></a>
 <br>
 <br>
 

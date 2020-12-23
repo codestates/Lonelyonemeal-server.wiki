@@ -1,4 +1,4 @@
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/XFRTT3L/logo.png" alt="logo" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>upload image sites</a><br />
+<img src="https://i.ibb.co/XFRTT3L/logo.png" alt="logo" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>
 <br>
 <br>
 

@@ -1,4 +1,4 @@
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/tpkh7Fs/logo.png" alt="logo" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/tpkh7Fs/logo.png" alt="logo" width="300px" border="0"></a>
 <br>
 <br>
 

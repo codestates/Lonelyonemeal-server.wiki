@@ -53,5 +53,6 @@
 <br>
 
 ## Node & Npm Version
-* 확인 후 수정
+* Node : 12.18.3
+* Npm : 6.14.6
 <br>

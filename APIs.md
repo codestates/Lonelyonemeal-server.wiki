@@ -1,4 +1,4 @@
-https://app.gitbook.com/@bsjp9400/s/teamproject/
+[API문서 링크](https://app.gitbook.com/@bsjp9400/s/teamproject/)
 
 ## 로그인 및 회원가입
 

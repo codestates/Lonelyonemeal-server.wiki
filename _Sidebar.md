@@ -14,3 +14,5 @@
 [📄 System Structure](https://github.com/codestates/night-server/wiki/System-Structure)
 
 [📄 WireFrame](https://github.com/codestates/night-server/wiki/WireFrame)
+
+[📄 Component Structure](https://github.com/codestates/Lonelyonemeal-server/wiki/Component-Structure)

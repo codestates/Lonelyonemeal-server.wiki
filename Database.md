@@ -1,6 +1,6 @@
 ## Schema
 
-마크다운으로 이미지 추가가 안되서 추후 마크다운 이미지 폴더 생성 후 필요한 이미지 추가 후 삽입 예정
+![alt text](https://github.com/codestates/Lonelyonemeal-server/blob/dev/Markdown/Schema.png?raw=true)
 
 ### Schema Description
 

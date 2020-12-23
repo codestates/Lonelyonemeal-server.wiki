@@ -1,4 +1,4 @@
-(PDF or 관련 링크 추가 예정)
+https://app.gitbook.com/@bsjp9400/s/teamproject/
 
 ## 로그인 및 회원가입
 

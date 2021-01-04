@@ -37,4 +37,39 @@
 ## 고독한 한끼를 소개합니다
 
 
+### LoadingPage
+로고에 호보시 로고가 돌아가고 클릭시 다음 오프닝 페이지로 넘어갑니다.<br><br>
+<a href="https://ibb.co/9yn1yVW"><img src="https://i.ibb.co/r5kz5cH/Untitled-3.jpg" alt="Untitled-3" border="0"></a>
+<br>
+
+### OpenningPage
+고독한 한끼에 마스코트 셰프가 출연하여 NPC 게임을 유사한 방식으로 셰프의 재밌는 말로 오프닝을 시작한다.<br><br>
+<a href="https://ibb.co/GRFxSJh"><img src="https://i.ibb.co/2d5n46b/Untitled-4.jpg" alt="Untitled-4" border="0"></a>
+<br>
+
+### MainPage
+메인페이지에서는 자신의 냉장고에 있는 재료를 선택 하고, 레시피 추천받기를 실행 할 수 있습니다. <br><br>
+<a href="https://ibb.co/yq09mh6"><img src="https://i.ibb.co/NKxvg19/Untitled-5.jpg" alt="Untitled-5" border="0"></a>
+<br>
+
+### MainPage - ResultMeal
+셰프 에게 추천받기를 누르면 나오는 결과 값 화면 입니다. 레시피 이미지를 누르면 레시피 동영상 링크로 이동합니다. 마음에 드는 레시피는 저장하고 마이페이지에서 볼 수 있습니다.<br><br>
+<a href="https://ibb.co/kSh7MkG"><img src="https://i.ibb.co/yQ89VGN/Untitled-6.jpg" alt="Untitled-6" border="0"></a>
+<br>
+
+### MyPage
+로그인하면 보이는 마이페이지 입니다. <br><br>
+<a href="https://ibb.co/BK1KXvZ"><img src="https://i.ibb.co/k6d6Rz8/Untitled-7.jpg" alt="Untitled-7" border="0"></a>
+<br>
+
+## LoginPage
+로그인 화면입니다. 깃허브 로그인 가능합니다. <br><br>
+<a href="https://ibb.co/gm95G0w"><img src="https://i.ibb.co/Bc3Xmhj/Untitled-2.jpg" alt="Untitled-2" border="0"></a>
+<br>
+
+## SignupPage
+회원가입 화면 입니다. <br><br>
+<a href="https://ibb.co/DYBGDpJ"><img src="https://i.ibb.co/m0nvC8j/Untitled-1.jpg" alt="Untitled-1" border="0"></a>
+<br>
+
 
